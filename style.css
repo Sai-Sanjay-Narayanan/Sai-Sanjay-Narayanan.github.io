@@ -155,6 +155,11 @@ img {
   overflow-wrap: break-word;
 }
 
+/* The first bold element in each entry is the paper title. */
+.publications li > strong:first-child {
+  font-size: calc(1em + 2px);
+}
+
 p.proof {
   background-color: rgb(235,235,235);
   border-style: solid;
