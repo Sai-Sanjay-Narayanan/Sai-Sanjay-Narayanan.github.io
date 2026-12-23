@@ -92,14 +92,14 @@ img {
   background-color: #edf1f4;
 }
 
-.home-intro h1 {
+.home-intro > p:first-child {
   margin-top: 0;
 }
 
 @media (min-width: 768px) {
   .home-layout {
     grid-template-columns: 300px minmax(0, 1fr);
-    gap: 20px;
+    gap: 40px;
   }
 }
 
