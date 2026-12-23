@@ -3,37 +3,21 @@ layout: default
 title: Blog Home
 ---
 
-<p>These blog posts are primarily me documenting whatever I find interesting (currently within mathematics and machine learning). I hope to regularly add more content.
+<p>Here is a list of blog posts where I document whatever I find interesting (usually related to mathematics or machine learning). They are primarily for my own reference.
 </p>
 
-<p id="math-blogs-title" onclick = "toggleBlogs('math-blog-list')" style = "cursor: pointer;">
-        <b>Math Blogs</b> </p> 
-    <ul id="math-blog-list" style = "display:none;">
-        {% for post in site.mathblogs %}
-        <li><a href="{{ post.url }}">{{ post.title }}</a></li>
-        {% endfor %}
-    </ul> 
+<!-- Show published posts, newest first. Add new Markdown files to _allblogs. -->
+{% assign all_posts = site.allblogs | where_exp: 'post', 'post.published != false' | sort: 'date' | reverse %}
+<ul>
+  {% for post in all_posts %}
+  <li>
+    <a href="{{ post.url }}">{{ post.title | escape }}</a>
+    &mdash; <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+  </li>
+  {% endfor %}
+</ul>
 
 <!--
-<p id="physics-blogs-title" onclick = "toggleBlogs('physics-blog-list')" style = "cursor: pointer;">
-        <b>Physics Blogs</b> </p> 
-    <ul id="physics-blog-list" style = "display:none;">
-        {% for post in site.physicsblogs %}
-        <li><a href="{{ post.url }}">{{ post.title }}</a></li>
-        {% endfor %}
-    </ul>
--->
-
-<p id="ai-blogs-title" onclick = "toggleBlogs('ai-blog-list')" style = "cursor: pointer;">
-        <b>AI Blogs</b> </p> 
-    <ul id="ai-blog-list" style = "display:none;">
-        {% for post in site.aiblogs %}
-        <li><a href="{{ post.url }}">{{ post.title }}</a></li>
-        {% endfor %}
-    </ul>  
-
-<!--
-Hey there! This is for testing. Link to pdf: <a href="/muehlebach19a.pdf">here</a>
 <p class="proof"> 
 It is trivial that $\lVert x - y \rVert = \lVert x \rVert$, hence we are done. Hi.
 </p>

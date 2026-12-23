@@ -1,6 +1,10 @@
 ---
 title: "VAE Notes"
 layout: default
+date: 2026-01-08
+permalink: /blogs/ai/vae_handwritten_notes.html
+category: ai
+published: false
 ---
 # Latent Generative Models
 

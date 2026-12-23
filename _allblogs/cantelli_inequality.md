@@ -1,6 +1,9 @@
 ---
 title: "Cantelli's Inequality (and a general recipe for deriving moment bounds for probabilities)"
 layout: default
+date: 2026-06-23
+permalink: /blogs/math/cantelli_inequality.html
+category: math
 ---
 
 I recently came across a stronger version of Chebyshev's inequality (called Cantelli's inequality) for one sided tail bounds. But before I state what it is, I would like to share a general recipe for deriving such bounds to begin with.

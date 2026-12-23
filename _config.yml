@@ -1,15 +1,9 @@
 # Jekyll configuration file
 
 collections:
-  mathblogs:
+  allblogs:
     output: true
-    permalink: /blogs/math/:name.html
-  physicsblogs:
-    output: true
-    permalink: /blogs/physics/:name.html
-  aiblogs:
-    output: true
-    permalink: /blogs/ai/:name.html
+    permalink: /blogs/:name.html
 
 # Set the markdown processor
 markdown: kramdown
