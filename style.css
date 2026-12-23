@@ -4,6 +4,7 @@
 
 body {
   background-color: #FFFFFF;
+  font-family: Arial, sans-serif;
   font-size: 16px;
   line-height: 1.6;
   margin: 0;
@@ -130,7 +131,7 @@ img {
   padding: 8px 16px;
   text-decoration: none;
   font-size: 16px;
-  font-family: sans-serif;
+  font-family: inherit;
 }
 
 @media (min-width: 768px) {
