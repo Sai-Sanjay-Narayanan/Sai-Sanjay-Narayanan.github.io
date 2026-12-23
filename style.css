@@ -157,7 +157,7 @@ img {
 
 /* The first bold element in each entry is the paper title. */
 .publications li > strong:first-child {
-  font-size: calc(1em + 2px);
+  font-size: calc(1em + 4px);
 }
 
 p.proof {
