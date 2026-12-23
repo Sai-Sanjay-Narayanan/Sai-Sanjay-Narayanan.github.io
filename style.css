@@ -144,6 +144,16 @@ img {
   color: blue;
 }
 
+.publications {
+  padding-left: 24px;
+}
+
+.publications li {
+  margin-bottom: 24px;
+  padding-left: 4px;
+  overflow-wrap: break-word;
+}
+
 p.proof {
   background-color: rgb(235,235,235);
   border-style: solid;
