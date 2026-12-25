@@ -97,6 +97,54 @@ img {
   margin-top: 0;
 }
 
+.home-updates {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid #e0e4e8;
+}
+
+.home-updates h2 {
+  margin: 0 0 16px;
+  font-size: 1.5rem;
+}
+
+.updates-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.updates-list li {
+  margin-bottom: 16px;
+}
+
+.updates-list time {
+  color: #526273;
+  font-size: 0.9em;
+}
+
+.update-message {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.update-message > :first-child {
+  margin-top: 0;
+}
+
+.update-message > :last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .updates-list li {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 16px;
+    align-items: baseline;
+  }
+}
+
 @media (min-width: 768px) {
   .home-layout {
     grid-template-columns: 300px minmax(0, 1fr);

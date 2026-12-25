@@ -27,5 +27,21 @@ title: Home
     <p>
       Previously, I completed my dual degree (B.Tech in Engineering Physics + M.Tech in Electrical Engineering) from Indian Institute of Technology Madras, where I worked with <a href="https://www.ee.iitm.ac.in/uday/">Prof. Uday Khankhoje</a> and <a href="https://sites.google.com/site/avhishek1984/">Prof. Avhishek Chatterjee</a>.
     </p>
+    <section class="home-updates" aria-labelledby="updates-heading">
+      <h2 id="updates-heading">Updates</h2>
+      {% assign updates = site.data.updates | sort: 'date' | reverse %}
+      {% if updates.size > 0 %}
+      <ul class="updates-list">
+        {% for update in updates %}
+        <li>
+          <time datetime="{{ update.date | date: '%Y-%m-%d' }}">{{ update.date | date: '%b %-d, %Y' }}</time>
+          <div class="update-message">{{ update.message | markdownify }}</div>
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <p>Paper announcements, preprints, and other news will appear here.</p>
+      {% endif %}
+    </section>
   </section>
 </div>

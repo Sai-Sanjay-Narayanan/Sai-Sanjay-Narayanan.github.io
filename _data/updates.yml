@@ -1,0 +1,11 @@
+# Add entries using this format (remove the leading # characters).
+# Dates use YYYY-MM-DD. Messages support Markdown links and emphasis.
+# The homepage automatically sorts entries newest first.
+# Remove the empty list [] below when adding your first entry.
+#
+# - date: "2026-12-25"
+#   message: 'Our preprint, [Paper title](https://arxiv.org/abs/YOUR-ID), is now available.'
+#
+# - date: "2026-12-01"
+#   message: 'Our paper, **Paper title**, has been accepted at Conference Name.'
+[]
