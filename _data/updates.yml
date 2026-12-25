@@ -9,5 +9,5 @@
 # - date: "2026-12-01"
 #   message: 'Our paper, **Paper title**, has been accepted at Conference Name.'
 
-- date: "2026-12-25"
+- date: "2026-12-17"
   message: 'Our paper, [Generative Auto Encoders via Picard Iterated Wasserstein Gradient Flows](https://arxiv.org/abs/2612.35692), was accepted to ICLR 2027.'
